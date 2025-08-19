@@ -1,0 +1,136 @@
+{
+  "users": [],
+  "groups": [],
+  "antilink": {
+    "120363405193732147@g.us": {
+      "enabled": true,
+      "action": "warn"
+    },
+    "120363402616702182@g.us": {
+      "enabled": true,
+      "action": "warn"
+    },
+    "120363400051213947@g.us": {
+      "enabled": true,
+      "action": "kick"
+    },
+    "120363402588177767@g.us": {
+      "enabled": true,
+      "action": "kick"
+    },
+    "120363421885492622@g.us": {
+      "enabled": true,
+      "action": "kick"
+    }
+  },
+  "antibadword": {
+    "120363400051213947@g.us": {
+      "enabled": true,
+      "action": "warn"
+    }
+  },
+  "warnings": {
+    "120363402616702182@g.us": {
+      "245273016156327@lid": 0,
+      "238160583901269@lid": 1,
+      "192844685955318@lid": 1,
+      "149839010644003@lid": 1,
+      "10106326536201@lid": 1,
+      "142240810840210@lid": 1,
+      "52326056386769@lid": 0,
+      "92827631501320@lid": 1,
+      "126684590276614@lid": 1,
+      "264647915647197@lid": 1,
+      "232890306691165@lid": 1,
+      "143043969716351@lid": 2,
+      "232564593815789@lid": 0,
+      "256551818383382@lid": 1,
+      "135889191723148@lid": 2,
+      "56337488691326@lid": 0,
+      "211952643121394@lid": 1,
+      "9234381025439@lid": 1,
+      "258351241937046@lid": 1,
+      "53906268782669@lid": 2,
+      "27823133724852@lid": 2,
+      "82008189476921@lid": 2,
+      "127921792483378@lid": 2,
+      "149933617377485@lid": 1,
+      "108723355820132@lid": 0,
+      "215620461289479@lid": 2,
+      "27483999101145@lid": 2,
+      "31998127145021@lid": 1,
+      "279847385432094@lid": 1,
+      "254464078430262@lid": 1,
+      "116969424613582@lid": 2,
+      "269114664812668@lid": 0,
+      "199055258996817@lid": 1,
+      "114208045809696@lid": 1,
+      "209229868728363@lid": 1,
+      "167667335991496@lid": 2,
+      "231194197274786@lid": 1,
+      "171313679360138@lid": 1,
+      "261035546153117@lid": 1
+    },
+    "120363405193732147@g.us": {
+      "5214641282850@s.whatsapp.net": 0,
+      "6283157594568@s.whatsapp.net": 1,
+      "5215515333449@s.whatsapp.net": 1,
+      "573102152999@s.whatsapp.net": 1,
+      "5216562225599@s.whatsapp.net": 2,
+      "56930840948@s.whatsapp.net": 1,
+      "393514730691@s.whatsapp.net": 1,
+      "50487543111@s.whatsapp.net": 1
+    },
+    "120363400051213947@g.us": {
+      "245273016156327@lid": 2
+    },
+    "120363421885492622@g.us": {
+      "50036486496338@lid": 1,
+      "187080537849914@lid": 3,
+      "22166863102138@lid": 3,
+      "77550114058268@lid": 4
+    }
+  },
+  "sudo": [],
+  "welcome": {
+    "120363400051213947@g.us": {
+      "enabled": true,
+      "message": " BIENVENIDO A LA COMUNIDAD ESPERO TE DIVIERTAS, POR FAVOR SOLO HACER TRADEOS CON ADMIN PARA EVITAR ESTAFAS",
+      "channelId": "120363161513685998@newsletter"
+    },
+    "120363402588177767@g.us": {
+      "enabled": true,
+      "message": " BIENVENIDO A LA COMUNIDAD ESPERO TE DIVIERTAS, POR FAVOR SOLO HACER TRADEOS CON ADMIN PARA EVITAR ESTAFAS",
+      "channelId": "120363161513685998@newsletter"
+    },
+    "120363421885492622@g.us": {
+      "enabled": true,
+      "message": " BIENVENIDO A LA COMUNIDAD ESPERO TE DIVIERTAS, POR FAVOR SOLO HACER TRADEOS CON ADMIN PARA EVITAR ESTAFAS",
+      "channelId": "120363161513685998@newsletter"
+    }
+  },
+  "goodbye": {
+    "120363422955121422@g.us": {
+      "enabled": true,
+      "message": "╔═⚔️ GOODBYE ⚔️═╗\n║ 🛡️ User: {user}\n║ 🏰 Kingdom: {group}\n╠═══════════════╣\n║ ⚰️ We will never miss you!\n╚═══════════════╝",
+      "channelId": "120363161513685998@newsletter"
+    },
+    "120363400051213947@g.us": {
+      "enabled": true,
+      "message": "ojala que encuentres a tu papá que se fue a comprar leche 😉",
+      "channelId": "120363161513685998@newsletter"
+    },
+    "120363402588177767@g.us": {
+      "enabled": true,
+      "message": "ojala que encuentres a tu papá que se fue a comprar leche 😉",
+      "channelId": "120363161513685998@newsletter"
+    },
+    "120363421885492622@g.us": {
+      "enabled": true,
+      "message": "ojala que encuentres a tu papá que se fue a comprar leche 😉",
+      "channelId": "120363161513685998@newsletter"
+    }
+  },
+  "chatbot": {},
+  "autoReaction": false
+}
